@@ -171,7 +171,7 @@ To read the complete project report visit:
 
 ---
 
-**Limitations:** The model was trained on a single 30-day dataset using an 80/20 random split (`random_state=13`), so `R² = 0.9617` reflects that held-out split only. It has not been tested on future dates, different locations, or other seasons, so treat its predictions as preliminary.
+**Limitations:** The model was trained on a single 30-day dataset (`500` hourly rows) using an 80/20 random split (`400` train / `100` test, `random_state=13`), so `R² = 0.9617` reflects that held-out split only. It has not been tested on future dates, different locations, or other seasons, so treat its predictions as preliminary.
 We learned a lot. Thanks.
 
 FAST NUCES Islamabad | Spring 2026
